@@ -3,7 +3,7 @@ module github.com/lleontor705/cortex-ia/v2
 go 1.26.1
 
 require (
-	github.com/charmbracelet/bubbles v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/lipgloss v1.1.0
 	github.com/tailscale/hujson v0.0.0-20260727124030-b80ff77dac4f
